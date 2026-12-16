@@ -1,6 +1,6 @@
 # Releases
 
-## 15.4.3 (December 14th, 2026)
+## 15.4.3 (December 16th, 2026)
 
 ### Changes
 
