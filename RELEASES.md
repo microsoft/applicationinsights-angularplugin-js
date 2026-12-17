@@ -1,16 +1,15 @@
 # Releases
 
-## 15.4.3 (November 5th, 2026)
+## 15.4.3 (January 4th, 2027)
 
 ### Changes
 
-Updated Application Insights SDK dependencies to `^3.4.6`.
-
-Updated audited build and development dependencies to resolve security vulnerabilities, including the fast-uri CVE remediation.
-
-Updated Angular and Node.js build tooling for the October 2026 Node.js security releases.
-
-Refreshed sample application dependencies and GitHub Actions.
+- Updated `@microsoft/applicationinsights-web`, `@microsoft/applicationinsights-analytics-js`, `@microsoft/applicationinsights-core-js`, and `@microsoft/applicationinsights-properties-js` to `^3.4.7`.
+- Updated build, development, and sample dependencies for security fixes, including `fast-uri`, `tar`, `css-what`, `minimatch`, and `cross-spawn`.
+- Removed the vulnerable `keyv` dependency from the lint toolchain.
+- Updated Angular and Node.js build tooling for the October 2026 Node.js security releases.
+- Clarified that the Angular plugin is not ES3 compatible and follows Angular's browser support requirements.
+- Refreshed GitHub Actions and added automated notifications, reminders, and follow-up for issues awaiting author feedback.
 
 ## 15.4.2 (September 9th, 2026)
 
