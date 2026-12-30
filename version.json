@@ -10,7 +10,7 @@
         },
         "applicationinsights-angularplugin-sample": {
             "package": "sample/applicationinsights-angularplugin-sample/package.json",
-            "release": "0.4.3"
+            "release": "0.4.4"
         }
     }
 }
